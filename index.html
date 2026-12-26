@@ -11,6 +11,24 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Beauty Creation: cinematic studio hero */
+.hero{position:relative!important;isolation:isolate;overflow:hidden;min-height:clamp(680px,88svh,940px)!important;display:flex!important;align-items:center!important;padding:clamp(64px,9vw,120px) clamp(20px,6vw,90px)!important;background:#48101f!important;}
+.hero-bg{position:absolute!important;inset:0!important;z-index:-2!important;display:block!important;overflow:hidden!important;}
+.hero-bg img{width:100%!important;height:100%!important;display:block!important;object-fit:cover!important;object-position:center 48%!important;animation:studioSlowZoom 24s ease-in-out infinite alternate!important;}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(48,5,19,.91) 0%,rgba(72,16,31,.78) 43%,rgba(72,16,31,.38) 100%),linear-gradient(0deg,rgba(42,5,17,.42),transparent 55%);pointer-events:none;}
+.hero-text{position:relative!important;z-index:1!important;width:min(720px,100%)!important;max-width:720px!important;margin:0!important;animation:heroTextReveal 1.1s cubic-bezier(.2,.7,.2,1) both;}
+.hero-text .kicker{animation:heroTextReveal 1s .08s both;}
+.hero-text h1{animation:heroTextReveal 1s .2s both;text-shadow:0 3px 24px rgba(0,0,0,.18);}
+.hero-text .sub{animation:heroTextReveal 1s .34s both;}
+.hero-text .orn,.hero-text .meta{animation:heroTextReveal 1s .46s both;}
+.hero-text .actions{animation:heroTextReveal 1s .58s both;display:flex;flex-wrap:wrap;gap:14px;}
+@keyframes studioSlowZoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+@keyframes heroTextReveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.hero{min-height:calc(100svh - 70px)!important;padding:76px 22px 86px!important;align-items:center!important;text-align:center!important;}.hero:before{background:linear-gradient(180deg,rgba(48,5,19,.72),rgba(72,16,31,.78) 45%,rgba(48,5,19,.88)),linear-gradient(90deg,rgba(48,5,19,.25),rgba(48,5,19,.25));}.hero-bg img{object-position:54% center!important;}.hero-text{margin:auto!important;}.hero-text .orn{margin-left:auto!important;margin-right:auto!important;}.hero-text .actions{justify-content:center!important;}.hero-text .actions .btn{min-width:min(100%,260px);}.hero-text .meta{max-width:440px;margin-left:auto!important;margin-right:auto!important;}}
+@media(prefers-reduced-motion:reduce){.hero-bg img,.hero-text,.hero-text *{animation:none!important;transition:none!important;}}
+</style>
+
 <script>document.documentElement.className='js'</script>
 </head>
 <body>
@@ -26,7 +44,7 @@
 <p class="sub">Creating Timeless Bridal Beauty &amp; Unforgettable Moments.</p><div class="orn" aria-hidden="true"><span>✦</span></div>
 <p class="meta">Jaipur | Available for Destination Weddings | 6+ Years Experience</p>
 <div class="actions"><a class="btn gold" href="contact.html#book">Book Your Appointment</a><a class="btn line light" href="gallery.html">Explore My Work</a></div></div>
-<div class="arch"><img src="studio.jpg" alt="Luxury Beauty Creation makeup studio interior" fetchpriority="high"></div></section>
+<div class="hero-bg" aria-hidden="true"><img src="studio.png" alt="" fetchpriority="high"></div></section>
 <section><div class="split">
 <div class="portrait reveal"><span>S</span><img src="sunita.jpg" alt="Sunita, makeup artist" onerror="this.remove()"></div>
 <div class="reveal"><p class="kicker">Meet Sunita</p><h2>The Artist Behind The Art</h2><div class="orn" aria-hidden="true"><span>✦</span></div>
